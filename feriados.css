@@ -1,0 +1,171 @@
+*{
+    font-family: 'poppins';
+}
+
+
+body {
+    background-color: #6491aa;
+}
+
+main {
+    width: 1000px;
+    
+}
+
+h1 {
+    font-family:'oswald';
+    font-style: bold;
+    color: #223863;
+    font-size: 45px;
+    width: 75%;
+    
+}
+
+
+#titulo{
+    display: flex;
+}
+
+#logo{
+    width: 10%;
+    margin-right: 30px;
+}
+
+#escola-do-futuro{
+    width: 10%;
+    margin-left: 30px;
+}
+
+
+
+
+#linha {
+    padding-right: 1200px;
+   
+}
+
+
+
+#catalogo {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: #78c8f1 ;
+    width: 100%;
+    text-align: center;
+    
+}
+
+
+
+#catalogo a {
+    padding-right: 30px;
+    padding-left: 30px;
+    color: #417f9f;
+    font-size: 19px;
+    font-weight: bolder;
+    font-family: 'open sans';
+    text-decoration: none;
+    text-align: center;
+
+}
+
+#catalogo a:hover {
+    color: white;
+    transition: 0.2s;
+}
+
+#caixinha {
+    border-radius: 10px;
+    display: inline-block;
+    background-color: white;
+    height: 120 em;
+    width: 80em;
+    margin-top: 35px;
+    margin-left: 320px;
+}
+
+#h2inicio {
+    color: #364e80;
+    font-family: 'Arimo';
+    font-style: italic;
+    margin-left: 50px;
+}
+
+
+#h2inicio hr {
+    margin-right: 50px;
+}
+
+
+#texto1 {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin-left: 40px;
+
+}
+
+#h2subtitulo {
+    color: #417f9f;
+    font-family: 'Arimo';
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+#texto2 {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin-left: 40px;
+
+}
+
+#h3subtitulo {
+    color: #417f9f;
+    font-family: 'Arimo';
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+#texto3 {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin-left: 40px;
+}
+
+#h4subtitulo {
+    color: #417f9f;
+    font-family: 'Arimo';
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+#texto4 {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin-left: 40px;
+}
+
+#h5subtitulo {
+    color: #417f9f;
+    font-family: 'Arimo';
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+#texto5 {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin-left: 40px;
+}
+
+#h6subtitulo {
+    color: #417f9f;
+    font-family: 'Arimo';
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+#texto6 {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin-left: 40px;
+}

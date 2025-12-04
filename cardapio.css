@@ -1,0 +1,116 @@
+*{
+    font-family: 'poppins';
+}
+
+
+body {
+    background-color: #6491aa;
+}
+
+main {
+    width: 1000px;
+    
+}
+
+h1 {
+    font-family:'oswald';
+    font-style: bold;
+    color: #223863;
+    font-size: 45px;
+    width: 75%;
+    
+}
+
+
+#titulo{
+    display: flex;
+}
+
+#logo{
+    width: 10%;
+    margin-right: 30px;
+}
+
+#escola-do-futuro{
+    width: 10%;
+    margin-left: 30px;
+}
+
+
+#linha {
+    padding-right: 1200px;
+   
+}
+
+
+#catalogo {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: #78c8f1 ;
+    width: 100%;
+    text-align: center;
+    
+}
+
+
+
+#catalogo a {
+    padding-right: 30px;
+    padding-left: 30px;
+    color: #417f9f;
+    font-size: 19px;
+    font-weight: bolder;
+    font-family: 'open sans';
+    text-decoration: none;
+    text-align: center;
+
+}
+
+#catalogo a:hover {
+    color: white;
+    transition: 0.2s;
+}
+
+
+#caixinha {
+    border-radius: 10px;
+    display: inline-block;
+    background-color: white;
+    height: 55em;
+    width: 80em;
+    margin-top: 35px;
+    margin-left: 320px;
+    transition: height 0.2s ease;
+
+}
+
+
+
+#h2inicio {
+    color: #364e80;
+    font-family: 'Arimo';
+    font-style: italic;
+    margin-left: 50px;
+}
+
+
+#cardapio {
+    height: 100px;
+    width: 30px;
+    background-color: aqua;
+}
+
+
+#h2inicio hr {
+    margin-right: 50px;
+}
+
+#imagem {
+    position: absolute;
+    width: 150px;
+    margin-left: 200px;
+    margin-top: 30px;
+}
+
+
+  
